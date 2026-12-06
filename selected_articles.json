@@ -326808,5 +326808,79 @@
     "description": "",
     "published": "Sun, 06 Dec 2026 03:37:36 +0600",
     "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/",
+    "title": "Trump Names Michael Waltz as Next White House Press Secretary",
+    "link": "https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/",
+    "description": "",
+    "published": "Sun, 06 Dec 2026 08:46:23 +0600",
+    "source": "https://evilgodfahim.github.io/tm/feeds/feed.xml"
+  },
+  {
+    "id": "https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/",
+    "title": "MI6 chief warns of ‘cognitive warfare’ and increased threats by Russia",
+    "link": "https://archive.is/o/A5nuz/https://www.washingtonpost.com/world/2026/12/05/mi6-chief-warns-cognitive-warfare-increased-threats-by-russia/",
+    "description": "Blaise Metreweli, the head of Britain’s foreign intelligence agency,  said Moscow's actions \"across Europe\" are spurred by its frustration with the stalled war in Ukraine.",
+    "published": "Sun, 06 Dec 2026 08:46:23 +0600",
+    "source": "https://evilgodfahim.github.io/wpint/combined.xml"
+  },
+  {
+    "id": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
+    "title": "U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran",
+    "link": "https://archive.is/o/soww3/https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
+    "description": "Iran has also claimed it recovered the drone boat that rescued the American pilot.",
+    "published": "Sun, 06 Dec 2026 08:46:23 +0600",
+    "source": "https://evilgodfahim.github.io/wsjint/combined.xml",
+    "thumbnail": "https://images.wsj.net/im-37745699",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.straitstimes.com/world/united-states/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports",
+    "title": "China-linked hackers used AI to breach US agencies, NYT reports",
+    "link": "https://www.straitstimes.com/world/united-states/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports",
+    "description": "",
+    "published": "Sun, 06 Dec 2026 08:46:23 +0600",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://tass.com/world/2230205",
+    "title": "Le Pen says Europe should engage in dialogue with Russia on Ukrainian settlement",
+    "link": "https://tass.com/world/2230205",
+    "description": "",
+    "published": "Sun, 06 Dec 2026 08:46:23 +0600",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://asiatimes.com/2026/12/china-claims-a-role-in-us-north-korea-relations/",
+    "title": "China claims a role in US-North Korea relations",
+    "link": "https://asiatimes.com/2026/12/china-claims-a-role-in-us-north-korea-relations/",
+    "description": "",
+    "published": "Sun, 06 Dec 2026 08:46:23 +0600",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://spectator.com/article/once-a-majority-gets-more-from-the-state-than-they-put-in-it-effectively-kills-the-chances-of-serious-welfare-reform/",
+    "title": "Who will vote to shrink the state?",
+    "link": "https://spectator.com/article/once-a-majority-gets-more-from-the-state-than-they-put-in-it-effectively-kills-the-chances-of-serious-welfare-reform/",
+    "description": "By Stephen Pollard",
+    "published": "Sun, 06 Dec 2026 08:46:23 +0600",
+    "source": "https://evilgodfahim.github.io/sp/feeds/spectator_en.xml"
+  },
+  {
+    "id": "https://spectator.com/article/twilight-boomers-julia-yost/?edition=us&homepage-tracking=magazine_minor-article-3",
+    "title": "The twilight of the boomers",
+    "link": "https://spectator.com/article/twilight-boomers-julia-yost/?edition=us&homepage-tracking=magazine_minor-article-3",
+    "description": "Boomer doomer",
+    "published": "Sun, 06 Dec 2026 08:46:23 +0600",
+    "source": "https://evilgodfahim.github.io/sp/feeds/spectator_us.xml"
+  },
+  {
+    "id": "https://www.scmp.com/news/china/diplomacy/article/3376967/old-allies-new-terms-why-philippines-caught-between-donald-trump-and-china",
+    "title": "Old allies, new terms: why the Philippines is caught between Donald Trump and China",
+    "link": "https://www.scmp.com/news/china/diplomacy/article/3376967/old-allies-new-terms-why-philippines-caught-between-donald-trump-and-china",
+    "description": "",
+    "published": "Sun, 06 Dec 2026 08:46:23 +0600",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
   }
 ]
