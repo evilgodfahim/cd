@@ -331174,5 +331174,609 @@
     "source": "https://www.fastcompany.com/latest/rss",
     "thumbnail": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91655595-krashimarket.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.businessinsider.com/jensen-huang-gives-house-intel-few-answers-2026-12",
+    "title": "'A lot he doesn't recall': Jensen Huang gives House Intel few answers",
+    "link": "https://www.businessinsider.com/jensen-huang-gives-house-intel-few-answers-2026-12",
+    "description": "Lawmakers chastised the Nvidia CEO for repeatedly failing to address the national security implications of his affair with an alleged Chinese spy.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://feeds2.feedburner.com/businessinsider",
+    "thumbnail": "https://i.insider.com/6b1b40cbb54e5809c74e0ee7?format=jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.businessinsider.com/ai-stock-sell-off-data-centers-higher-rates-nscale-fed-2026-12",
+    "title": "Fresh AI financing fears and Fed woes send stocks plummeting",
+    "link": "https://www.businessinsider.com/ai-stock-sell-off-data-centers-higher-rates-nscale-fed-2026-12",
+    "description": "A stalled data center project and expectations for higher rates are driving a new sell-off in stocks on Thursday.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://feeds2.feedburner.com/businessinsider",
+    "thumbnail": "https://i.insider.com/6b1ad66ccc2b68f64e732583?format=jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.businessinsider.com/pslf-student-loan-forgiveness-applications-back-on-borrowers-debt-relief-2026-12",
+    "title": "Student-loan borrowers in public service will start to see their forgiveness applications processed ‘within the next week’",
+    "link": "https://www.businessinsider.com/pslf-student-loan-forgiveness-applications-back-on-borrowers-debt-relief-2026-12",
+    "description": "Undersecretary of Education Nicholas Kent said during a hearing that errors with Public Service Loan Forgiveness have been resolved.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://feeds2.feedburner.com/businessinsider",
+    "thumbnail": "https://i.insider.com/6b1ae526efeedefff8b7b6be?format=jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
+    "title": "FirstFT: Gadi Eisenkot wins confidence vote to replace Netanyahu as Israel’s prime minister",
+    "link": "https://archive.is/o/ggFl1/https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
+    "description": "Also in today’s newsletter: US and China to extend trade truce and Nvidia proposes renting its chips to foreign customers",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/ftint/combined.xml"
+  },
+  {
+    "id": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+    "title": "US inflation lodged at 3.7% as price rises pulse across American economy",
+    "link": "https://archive.is/o/ggFl1/https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+    "description": "Persistent cost pressures bolster bets on further interest rate increases by Federal Reserve",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/ftint/combined.xml"
+  },
+  {
+    "id": "https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1",
+    "title": "Canada plans to launch new overseas spy agency",
+    "link": "https://archive.is/o/ggFl1/https://www.ft.com/content/b36a36d9-2772-4ee0-89f5-2f24d55889f6?syn-25a6b1a6=1",
+    "description": "Prime Minister Mark Carney says lack of intelligence officers abroad puts country ‘at a disadvantage’",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/ftint/combined.xml"
+  },
+  {
+    "id": "https://www.ft.com/content/98e48b88-f19d-4340-9f0c-9a116022fc14",
+    "title": "November inflation data underpins Fed’s hawkish shift",
+    "link": "https://archive.is/o/ggFl1/https://www.ft.com/content/98e48b88-f19d-4340-9f0c-9a116022fc14",
+    "description": "US central bank will remain alert amid some signs of broadening price pressures offsetting lower energy prices",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/ftint/combined.xml"
+  },
+  {
+    "id": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+    "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+    "link": "https://archive.is/o/ggFl1/https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+    "description": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/ftint/combined.xml"
+  },
+  {
+    "id": "https://www.ft.com/content/e741bb75-9901-4daf-b28e-e2377d6b87ec?syn-25a6b1a6=1",
+    "title": "Lebanon postpones cabinet meeting after Hizbollah blocks roads",
+    "link": "https://archive.is/o/ggFl1/https://www.ft.com/content/e741bb75-9901-4daf-b28e-e2377d6b87ec?syn-25a6b1a6=1",
+    "description": "Prime minister decries campaign of intimidation after days of demonstrations by Iran-backed group",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/ftint/combined.xml"
+  },
+  {
+    "id": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
+    "title": "Trump says US and China will extend trade truce",
+    "link": "https://archive.is/o/ggFl1/https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
+    "description": "US president to meet China’s Xi Jinping at G20 summit next week",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/ftint/combined.xml"
+  },
+  {
+    "id": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
+    "title": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
+    "link": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
+    "description": "<p>Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestock</p><p>Tiny plastic fragments, “forever chemicals” and traces of the metals used in phones and batteries are being increasingly detected in food, according to a UN report.</p><p>The pollutants are entering the food chain through contaminated soil and water, where they are absorbed by crops, consumed by livestock, and accumulated in fish and shellfish that end up on the dinner table, according to the report by the Food and Agriculture Organization (FAO).</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/073a26f4d240114dfb88b67c7f39e78caf0335a3/437_0_6574_5260/master/6574.jpg?width=700&quality=85&auto=format&fit=max&s=78c65d5e316e838cb1a82092feb21cbc",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+    "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+    "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+    "description": "<p>Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’</p><p>The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict.</p><p>The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But it says their paramilitary enemies – the Rapid Support Forces – are even more guilty.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=700&quality=85&auto=format&fit=max&s=5555abc3463dc171544762a3b27f5067",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+    "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+    "description": "<p>The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coast</p><p>The Trump administration suspended funding from a powerful California coastal regulatory agency on Wednesday, deepening a conflict over what is permissible along the Golden state’s 1,100-mile coastline.</p><p>For months, the federal government has clashed with the California coastal commission, accusing the agency of exhibiting hostility toward offshore oil drilling and Elon Musk’s aerospace and rocket company SpaceX.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/a76a70cff9e022d8ffb6994eea2aaf8e4963f724/412_0_5200_4160/master/5200.jpg?width=700&quality=85&auto=format&fit=max&s=e2662f0ca3bb6453f753d0476b70a1e6",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+    "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+    "link": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+    "description": "<p>President claims Russia is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation</p><p></p><p>Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic <a href=\"https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot\">exclave of Kaliningrad</a>, using his annual televised press conference to reaffirm his territorial ambitions.</p><p>The Russian president said Moscow held the “strategic initiative” on the battlefield, while offering no timeline for ending the war and leaving open the prospect of further territorial conquests.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/3ff0bc59d4bb4bb1d963580bf1fac9050898fa2c/613_0_3998_3199/master/3998.jpg?width=700&quality=85&auto=format&fit=max&s=bc4b654c9f2aadddc0e30e9ea310a276",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+    "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+    "link": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+    "description": "<p>State-owned utility committed to investing in first phase of six nuclear power plants to operate from 2038</p><p>Europe’s biggest nuclear power renaissance of this century is to move ahead as France prepares to spend €100bn (£83bn) on the first phase of its most ambitious atomic programme of the last two decades.</p><p>The French state-owned utility EDF committed on Thursday to investing in six nuclear power plants that will start operating from 2038, launching Emmanuel Macron’s plans for an ambitious decades-long nuclear revival.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/fd05cd23af9221afca1bb350ab5d9175b2e6ca4f/303_0_6713_5370/master/6713.jpg?width=700&quality=85&auto=format&fit=max&s=2014ad2c28c0b863c603eae3a334720a",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+    "title": "US ends temporary protected status for eligible Lebanese people",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+    "description": "<p>Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’</p><p>The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States.</p><p>On Thursday, Markwayne Mullin, the homeland security secretary, <a href=\"https://x.com/SecMullinDHS/status/2131063381909987637\">announced</a> the decision, saying: “After reviewing conditions in the country and consulting with appropriate US government agencies, I have determined that Lebanon no longer continues to meet the law’s requirements to be designated for Temporary Protected Status.”</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/56c9a747076c49a204d1d242bc5a7c4103aaa7d7/559_0_5593_4474/master/5593.jpg?width=700&quality=85&auto=format&fit=max&s=b0d2b9605cb99f2f356e72d515e2b0c9",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+    "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+    "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+    "description": "<p>Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US</p><p>Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”.</p><p>Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/d61f22e00f5eff25540aa5df96f091acb3e0cf69/682_0_6818_5455/master/6818.jpg?width=700&quality=85&auto=format&fit=max&s=ab9da2454ee498e9bfd010aa15a5141b",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+    "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+    "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+    "description": "<p>New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government</p><p>Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-right rule.</p><p>On Thursday the former military chief won a confidence vote on his new government in the Knesset by a vote of 58 to 50. Eisenkot’s opponents shouted at lawmakers who voted in favour.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/9bf231ed755eb2b877f7485db696b92922a221b8/290_137_3447_2758/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=66195ff23d6c70b1860434648309a8d9",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+    "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
+    "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+    "description": "<p>Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/11/myefo-live-australian-federal-budget-jim-chalmers-mid-year-economic-update-2026\">Myefo 2026 live updates</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Jim Chalmers will delay infrastructure and defence spending into the 2030s, trim home battery subsidies, and move to further curtail disability support as part of an austere midyear budget update aimed squarely at establishing the government’s inflation-fighting credentials.</p><p>The treasurer said decisions taken in the midyear economic and fiscal outlook (Myefo), released on Friday morning, would <a href=\"https://www.theguardian.com/australia-news/2026/dec/10/chalmers-says-myefo-will-be-most-responsible-ever-as-labor-looks-to-reset-political-narrative\">improve the budget by $13.2bn over four years</a>, including a modest $300m this financial year.</p><p>$9.3bn from cancelling 22 major projects and the so-called “reprofiling” of existing road and rail infrastructure plans to beyond the forward estimates.</p><p>$3.8bn from freezing NDIS price caps and participant plan indexation for one year, and introducing differentiated pricing for services.</p><p>$3.2bn from stricter rules in the popular cheaper home batteries program.</p><p>Pushing about $2bn in defence spending to 2030-2031.</p><p>Another $2bn in savings from consultant and labour hire spending in the federal public service.</p><p>$1.1bn from a fee growth cap on the government’s worker retention payment for the early childhood education and care sector.</p><p>About $4.6bn over more than a decade from increasing assurance and transparency of student disability loadings for schools.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/c63614f29481a5b210a017741a425e5bcc3c6375/2_0_4686_3749/master/4686.jpg?width=700&quality=85&auto=format&fit=max&s=a368bd56fb8324c46e24a70cecc25ebc",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+    "title": "US House passes fourth war powers resolution in effort to end Iran war",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+    "description": "<p>Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans</p><p>The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran, dealing the president a likely symbolic rebuke weeks before Democrats are set to take control of Congress.</p><p>The war powers resolution introduced by Republican congressman Thomas Massie passed by a 213-208 vote, with the support of all Democrats and four Republicans.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/a67553a60f7de9daa1baa9b90a832c8a5056ea31/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=fa80964edb4c93c7bbd721d852a3744a",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+    "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+    "description": "<p>Resolution introduced by outgoing Republican congressman Thomas Massie passes with 213-208 votes </p><ul><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&amp;utm_campaign=BN22326&amp;utm_content=signup&amp;utm_term=standfirst&amp;utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p>Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive congresswoman who announced she would run for US Senate in 2028.</p><p><strong>“I give her a lot of credit, she came from a different place in life, she was a bartender, we all know a lot of bartenders, and now she’ll be a senator most likely, so I give her a lot of credit,”</strong> Trump said.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/d821c74027b5cabb736770de6cf85c138617a438/691_0_6911_5529/master/6911.jpg?width=700&quality=85&auto=format&fit=max&s=66e7c9c1e75647bba2a23ab916916351",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+    "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+    "description": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-vonderleyen-1-zcqb/10int-vonderleyen-1-zcqb-mediumSquareAt3X.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
+    "title": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
+    "description": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10skorea-chief-justice-01-zjfh/10skorea-chief-justice-01-zjfh-mediumSquareAt3X.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+    "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+    "description": "The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-uk-eritrea-qbjc/10int-uk-eritrea-qbjc-mediumSquareAt3X.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+    "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+    "description": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+    "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+    "description": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10INT-NORWAY-NOBEL-01-kqzc/10INT-NORWAY-NOBEL-01-kqzc-mediumSquareAt3X.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.washingtonpost.com/world/2026/12/10/eu-abruptly-delays-decision-budget-ukraine-funding/",
+    "title": "E.U. abruptly delays decision on budget and Ukraine funding",
+    "link": "https://archive.is/o/A5nuz/https://www.washingtonpost.com/world/2026/12/10/eu-abruptly-delays-decision-budget-ukraine-funding/",
+    "description": "Spanish Prime Minister Pedro Sánchez said he could not greenlight a deal after his party lost in elections last month, prompting the whole gathering to be effectively scrapped.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/wpint/combined.xml"
+  },
+  {
+    "id": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+    "title": "Gadi Eisenkot confirmed as Israels prime minister with Netanyahu ousted",
+    "link": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+    "description": "",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+    "title": "Ukraine launches its largest attack on Russia’s Taganrog since the start of the full-scale war, likely targeting a drone factory. Russia strikes Ukrainian cities, hitting a shopping mall in Chernihiv.",
+    "link": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+    "description": "",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://www.anews.com.tr/world/2026/12/10/us-to-assess-regional-diplomacy-after-israel-forms-new-government-says-rubio",
+    "title": "US to assess regional diplomacy after Israel forms new government, says Rubio - A News",
+    "link": "https://www.anews.com.tr/world/2026/12/10/us-to-assess-regional-diplomacy-after-israel-forms-new-government-says-rubio",
+    "description": "US to assess regional diplomacy after Israel forms new government, says Rubio  A News",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/fpolicy/feed/geopolitics.xml"
+  },
+  {
+    "id": "content_6b1aee3396946ace372607a0",
+    "title": "Trump Pushes For Rate Cuts As Fed Signals More Hikes In 2027",
+    "link": "https://www.forbes.com/sites/simonmoore/2026/12/10/trump-renews-pressure-on-fed-to-cut-rates/",
+    "description": "President Trump pressures the Federal Reserve to cut interest rates as potential 2027 hikes raise concerns about inflation, government debt and Fed independence.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.forbes.com/business/feed/",
+    "thumbnail": "https://imageio.forbes.com/specials-images/imageserve/6b1aee5d45cee6259ce1388a/0x0.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.inc.com/chloe-aiello/hackers-attacked-unemployment-systems-in-17-states-is-yours-on-the-list/91450063",
+    "title": "Hackers Attacked Unemployment Systems in 17 States. Is Yours on the List?",
+    "link": "https://www.inc.com/chloe-aiello/hackers-attacked-unemployment-systems-in-17-states-is-yours-on-the-list/91450063",
+    "description": "<p>Portals in over a dozen states were affected, and some newly unemployed people may not be able to file for benefits.</p>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.inc.com/rss",
+    "thumbnail": "https://img-cdn.inc.com/image/upload/f_webp,q_auto,c_fit/vip/2026/12/cybersecurity-hack-unemployment-states-inc-2268988428.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+    "title": "Congress Must Take Back Anti-Inflation Policy",
+    "link": "https://archive.is/o/xWwb1/https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12?&&",
+    "description": "<p>Judging by the latest remarks from members of the US Federal Reserve Board, it would be folly to expect the central bank to rein in inflation and alleviate voters’ cost-of-living concerns. The Fed wants higher interest rates, which will only make cars, houses, tuition, and credit-card debt less affordable.</p>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/ps/combined.xml"
+  },
+  {
+    "id": "6b1b212616781a39126d9f2c",
+    "title": "The Twilight of the Trump Enablers",
+    "link": "https://www.newyorker.com/news/letter-from-trumps-washington/the-twilight-of-the-trump-enablers",
+    "description": "As Mitch McConnell and other Trump-ambivalent Republicans leave the Senate, never forget that they could have stopped Trump’s worst excesses. They chose not to.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.newyorker.com/feed/rss",
+    "thumbnail": "https://media.newyorker.com/photos/6b1b214d965697532e026127/master/pass/Glasser-261210.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "6b19dc36d4a90f563ebf6ff0",
+    "title": "In “The Body,” Femininity is a Religion",
+    "link": "https://www.newyorker.com/podcast/critics-at-large/in-the-body-femininity-is-a-religion",
+    "description": "The Netflix series combines elements of “The Crucible” and “Mean Girls” to explore the tyrannies and pleasures of teen girlhood.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.newyorker.com/feed/rss",
+    "thumbnail": "https://media.newyorker.com/photos/650b59e2f49b447c4924fa7b/master/pass/CAL-WEB.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "6b107503a775bd735a4349c2",
+    "title": "The True-Crime Machine Is Not Done with JonBenét Ramsey",
+    "link": "https://www.newyorker.com/culture/progress-report/the-true-crime-machine-is-not-done-with-jonbenet-ramsey",
+    "description": "After thirty years, one of the most bizarre sagas of the nineteen-nineties retains its power to shock.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.newyorker.com/feed/rss",
+    "thumbnail": "https://media.newyorker.com/photos/6b11ec717d6f483256927b50/master/pass/Winter_JonBenet.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.businessinsider.com/how-bevin-bells-makes-all-of-the-salvation-armys-bells-2026-12",
+    "title": "Making 500,000 Christmas bells a year at America's only bell factory",
+    "link": "https://www.businessinsider.com/how-bevin-bells-makes-all-of-the-salvation-armys-bells-2026-12",
+    "description": "Bevin Bells is the last remaining bell manufacturer in America. It makes all of the Salvation Army's bells and more than 500,000 sleigh bells a year.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://feeds2.feedburner.com/businessinsider",
+    "thumbnail": "https://i.insider.com/6b1af8a3cc2b68f64e7326b1?format=jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "tag:theatlantic.com,2026:50-689751",
+    "title": "America Wasn’t Always Divided by Red vs. Blue",
+    "link": "https://www.theatlantic.com/newsletters/2026/12/america-red-vs-blue-history/689751/",
+    "description": "The color-coding of the country’s political factions is a relatively recent invention.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://feeds.feedburner.com/TheAtlantic",
+    "thumbnail": "https://cdn.theatlantic.com/thumbor/xDdhcLpgMgc7qPxydu8C4xhk21o=/media/newsletters/2026/12/2026_12_10_Time_Travel_Thursdays_When_America_Became_Red_and_Blue/original.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "tag:theatlantic.com,2026:50-689731",
+    "title": "Why New York Sacrificed Its Safe Subways",
+    "link": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/",
+    "description": "Jacky Liang’s killing was preventable.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://feeds.feedburner.com/TheAtlantic",
+    "thumbnail": "https://cdn.theatlantic.com/thumbor/FQwSgUc4-rGoeC_SdZBr1CycDG8=/media/img/mt/2026/12/2026_12_09_Subway_Crime/original.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "tag:theatlantic.com,2026:50-689729",
+    "title": "The Right’s Obsession With Sharia Law",
+    "link": "https://www.theatlantic.com/podcasts/2026/12/the-rights-obsession-with-sharia-law/689729/",
+    "description": "Texas Republicans made Islam a focal point of the midterms. What happens after the blue wave?",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://feeds.feedburner.com/TheAtlantic",
+    "thumbnail": "https://cdn.theatlantic.com/thumbor/zJ5hDTlE0tKlxk7M-SltpFoBCGI=/media/img/mt/2026/12/2026_12_09_Radio_Atlantic_islamophobia_Horizontal-1/original.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "tag:theatlantic.com,2026:50-689732",
+    "title": "Why Can’t America’s Public Schools Communicate in Simple Language?",
+    "link": "https://www.theatlantic.com/newsletters/2026/12/america-public-schools-communication-problem-lausd/689732/",
+    "description": "Districts across the country use writing so awful that no competent teacher would allow it in a freshman composition class.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://feeds.feedburner.com/TheAtlantic",
+    "thumbnail": "https://cdn.theatlantic.com/thumbor/qRc3ErNVHLQDuLsGCRuy-OzuoA0=/media/img/mt/2026/12/2026_11_30_Public_Schools_and_the_English_Language/original.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "tag:theatlantic.com,2026:50-689722",
+    "title": "The False Crisis of Family Estrangement",
+    "link": "https://www.theatlantic.com/family/2026/12/family-estrangement-trend/689722/",
+    "description": "Young adults as a whole get along quite well with their parents.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://feeds.feedburner.com/TheAtlantic",
+    "thumbnail": "https://cdn.theatlantic.com/thumbor/UjqzBT_7dYLsfBLl1bXYQ4ThqGc=/media/img/mt/2026/12/2026_12_09_estrangement/original.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://time.com/article/2026/12/10/nathan-fielder-a-year-in-time/",
+    "title": "Nathan Fielder Questions if There Is an Authentic Self",
+    "link": "https://time.com/article/2026/12/10/nathan-fielder-a-year-in-time/",
+    "description": "",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/tm/feeds/feed.xml"
+  },
+  {
+    "id": "https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands",
+    "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
+    "link": "https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands",
+    "description": "<p>As the government embraces foreign-owned open-pit mines, Indigenous communities say SilverCorp is polluting the water – and trampling on their cultural identity</p><p>In <a href=\"https://www.theguardian.com/world/ecuador\">Ecuador</a>’s Bolívar province, between the highlands and the coast, an ancestral Indigenous legend tells of a rock that once roared and spontaneously burst into flames during the summer. “The <em>Piedra Negra</em> [Black Rock], is an enchanted mountain,” says Fausto Arechua, pointing into the distance at what remains of the dark natural formation his community considers a sacred protector.</p><p>Today, the only sound at the top of the mountain is the backhoe loaders and diggers working nonstop to create a new mine.</p> <a href=\"https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/7620e99388b99d5484ede38cfacb1a9298949258/0_0_4486_3588/master/4486.jpg?width=700&quality=85&auto=format&fit=max&s=553b833306c36a8a0abf66f46977907b",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+    "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+    "link": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+    "description": "<p>The magazine says the Anthropic founder has played a ‘historic’ role in artificial intelligence development</p><p>Time magazine has named Anthropic CEO and founder Dario Amodei its “Person of the Year”, citing his “historic” role in artificial intelligence development.</p><p>“For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race, Dario Amodei is TIME’s 2026 Person of the Year,” Sam Jacobs, Time’s editor-in-chief, <a href=\"https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/\">wrote in a letter</a> to readers.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic\">Continue reading...</a>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/746a59a410d2a1dc17654ed41220244c61f00c66/0_43_903_722/master/903.jpg?width=700&quality=85&auto=format&fit=max&s=32182a6b24c22154a065e350ec7a43bd",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
+    "title": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
+    "description": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/10/world/10israel-blog-ben-gvir-topart/10israel-blog-ben-gvir-topart-mediumSquareAt3X.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
+    "title": "Is Javier Milei Making Argentina Great Again?",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
+    "description": "The Argentine president has achieved landmark goals of wiping out the budget deficit and lowering inflation, but his citizens are far from enjoying an economic boom.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml",
+    "thumbnail": "https://static01.nyt.com/images/2026/11/25/multimedia/00int-argentina-milei-01-mhzk/00int-argentina-milei-01-mhzk-mediumSquareAt3X.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.washingtonpost.com/national-security/2026/12/10/rubios-dreams-white-house-cuba-are-collision-course/",
+    "title": "Rubio’s dreams for the White House and Cuba are on a collision course",
+    "link": "https://archive.is/o/A5nuz/https://www.washingtonpost.com/national-security/2026/12/10/rubios-dreams-white-house-cuba-are-collision-course/",
+    "description": "America’s top diplomat has time to run for president or pursue regime change in Havana — but not both.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/wpint/combined.xml"
+  },
+  {
+    "id": "oBTFog8wUgfBeJSUfG8T5P",
+    "title": "Books that do the postapocalypse right",
+    "link": "https://theweek.com/culture-life/books/books-that-do-the-postapocalypse-right-station-eleven-american-war-the-wall-ruins",
+    "description": "A flu pandemic, a civil war and a search for the past in these books set after the collapse",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://theweek.com/rss.xml",
+    "thumbnail": "https://cdn.mos.cms.futurecdn.net/pMibjjp93snXjFhVauuvve-1920-80.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "6b19f250149c1049d70dbfaa",
+    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+    "description": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.wired.com/feed/rss",
+    "thumbnail": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.newstatesman.com/?p=541753",
+    "title": "All the President’s Men and the paranoid style in American cinema",
+    "link": "https://www.newstatesman.com/culture/film/2026/12/all-the-presidents-men-50th-anniversary-paranoid-style-in-american-cinema",
+    "description": "Fifty years after it came out, Alan J Pakula’s Watergate thriller still shows us how to look at power",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.newstatesman.com/feed"
+  },
+  {
+    "id": "https://www.newstatesman.com/?p=541752",
+    "title": "Harry Potter and the Millennial Mind",
+    "link": "https://www.newstatesman.com/culture/books/2026/12/harry-potter-and-the-millennial-mind",
+    "description": "How JK Rowling created the moral universe of a generation – only for them to turn against her",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.newstatesman.com/feed"
+  },
+  {
+    "id": "https://www.thenation.com/?post_type=article&p=618148",
+    "title": "The Democrats Finally Did Something About Their Gerontocracy Problem",
+    "link": "https://www.thenation.com/article/politics/democrats-congress-committee-term-limts/",
+    "description": "<p>Chris Lehmann</p>\n<div><img alt=\"\" src=\"https://www.thenation.com/wp-content/uploads/2026/12/GettyImages-2283340437.jpg\" /></div>\n<div>\n<div class=\"wp-block-the-nation-dek article-title__dek\">\n<p>The decision to impose term limits on committee chairs is a sign that the party is coming to grips with its status as a seniority-first, results-second stronghold.</p>\n</div>\n</div>\n<p>The post <a href=\"https://www.thenation.com/article/politics/democrats-congress-committee-term-limts/\">The Democrats Finally Did Something About Their Gerontocracy Problem</a> appeared first on <a href=\"https://www.thenation.com\">The Nation</a>.</p>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.thenation.com/rss/articles",
+    "thumbnail": "https://www.thenation.com/wp-content/uploads/2026/12/GettyImages-2283340437.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://spectator.com/article/ideology-inevitably-leads-to-disaster-robert-harris-on-his-fascination-with-how-power-works/",
+    "title": "‘Ideology inevitably leads to disaster’: Robert Harris on his fascination with how power works",
+    "link": "https://spectator.com/article/ideology-inevitably-leads-to-disaster-robert-harris-on-his-fascination-with-how-power-works/",
+    "description": "By Michael Gove",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/sp/feeds/spectator_en.xml"
+  },
+  {
+    "id": "https://spectator.com/article/will-the-rise-of-ai-bring-back-the-concept-of-the-soul/?homepage-tracking=magazine-article-3",
+    "title": "Will the rise of AI bring back the concept of the soul?",
+    "link": "https://spectator.com/article/will-the-rise-of-ai-bring-back-the-concept-of-the-soul/?homepage-tracking=magazine-article-3",
+    "description": "Technology",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/sp/feeds/spectator_en.xml"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html",
+    "title": "The Supreme Court Has a Question About AR-15s. It Was Answered in 1962.",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html",
+    "description": "A Pentagon report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/nytop/combined.xml"
+  },
+  {
+    "id": "https://www.nytimes.com/video/opinion/100000011324031/is-family-just-another-relationship-we-can-quit.html",
+    "title": "Is Family Just Another Relationship We Can Quit?",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/video/opinion/100000011324031/is-family-just-another-relationship-we-can-quit.html",
+    "description": "More than 1,400 of you wrote in about your complicated families. Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/nytop/combined.xml"
+  },
+  {
+    "id": "https://www.washingtonpost.com/opinions/2026/12/10/how-congress-can-combat-world-ai-digital-crooks/",
+    "title": "How an emaciated government can counter a new world of digital crooks",
+    "link": "https://archive.is/o/lkW9s/https://www.washingtonpost.com/opinions/2026/12/10/how-congress-can-combat-world-ai-digital-crooks/",
+    "description": "The public needn’t panic about AI, but the government mustn’t dither, either.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/wpo/combined.xml"
+  },
+  {
+    "id": "https://www.washingtonpost.com/opinions/2026/12/10/china-beidou-satellites-pose-risk-us-infrastructure/",
+    "title": "The invisible Chinese signals reaching America’s infrastructure",
+    "link": "https://archive.is/o/lkW9s/https://www.washingtonpost.com/opinions/2026/12/10/china-beidou-satellites-pose-risk-us-infrastructure/",
+    "description": "The United States cannot afford to fall behind China in satellite navigation technology.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/wpo/combined.xml"
+  },
+  {
+    "id": "https://www.washingtonpost.com/opinions/2026/12/10/iran-lashed-parastoo-ahmadi-singing-with-her-hair-uncovered/",
+    "title": "She sang with her hair uncovered. Iran answered with a whip.",
+    "link": "https://archive.is/o/lkW9s/https://www.washingtonpost.com/opinions/2026/12/10/iran-lashed-parastoo-ahmadi-singing-with-her-hair-uncovered/",
+    "description": "Parastoo Ahmadi's 74 lashes should shock artists, students and ordinary citizens into action.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/wpo/combined.xml"
+  },
+  {
+    "id": "https://www.wsj.com/opinion/healthcare-isnt-a-normal-competitive-market-fa48213d",
+    "title": "Healthcare Isn’t a Normal Competitive Market",
+    "link": "https://archive.is/o/vL57B/https://www.wsj.com/opinion/healthcare-isnt-a-normal-competitive-market-fa48213d",
+    "description": "Costs can only be lowered and quality improved if the system is allowed to operate like a free market.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/wsjop/combined.xml",
+    "thumbnail": "https://opinion-images.wsj.net/im-81972012",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.wsj.com/opinion/the-afd-breaches-germanys-political-firewall-0fb78597",
+    "title": "The AfD Breaches Germany’s ‘Political Firewall’",
+    "link": "https://archive.is/o/vL57B/https://www.wsj.com/opinion/the-afd-breaches-germanys-political-firewall-0fb78597",
+    "description": "JD Vance gets his wish as the party attracts enough supporters to govern the state of Saxony-Anhalt.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/wsjop/combined.xml",
+    "thumbnail": "https://opinion-images.wsj.net/im-94335344",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.nakedcapitalism.com/?p=320691",
+    "title": "Men of Fajr: Or Why Statism Fears Spontaneous Action",
+    "link": "https://www.nakedcapitalism.com/2026/12/men-of-fajr-or-why-statism-fears-spontaneous-action.html",
+    "description": "The viral \"Men of Fajr\" dawn prayer movement reveals why modern states—especially weak ones—fear any spontaneous, unsanctioned gathering.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.nakedcapitalism.com/feed"
+  },
+  {
+    "id": "1135943",
+    "title": "America’s Vanishing Diplomats",
+    "link": "https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats",
+    "description": "The costs of a hollowed-out State Department.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.foreignaffairs.com/rss.xml"
+  },
+  {
+    "id": "1135949",
+    "title": "A U.S. Foreign Policy for a Multipolar World",
+    "link": "https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world",
+    "description": "How Democrats can move past a failed consensus.",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://www.foreignaffairs.com/rss.xml"
+  },
+  {
+    "id": "https://www.project-syndicate.org/commentary/rise-of-afd-failure-of-german-mainstream-politics-by-helmut-k-anheier-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+    "title": "The AfD Reveals the Failure of German Politics",
+    "link": "https://archive.is/o/xWwb1/https://www.project-syndicate.org/commentary/rise-of-afd-failure-of-german-mainstream-politics-by-helmut-k-anheier-2026-12?&&",
+    "description": "<p>Germany’s mainstream parties must accept that the far-right Alternative für Deutschland’s success is a measure of the political center’s own failure. Centrist parties have rested too comfortably on outdated, eroding power bases, pushing clientelist policies that do not speak to the majority of voters.</p>",
+    "published": "Fri, 11 Dec 2026 08:01:19 +0600",
+    "source": "https://evilgodfahim.github.io/ps/combined.xml"
   }
 ]
