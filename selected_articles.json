@@ -339442,5 +339442,111 @@
     "description": "Social work",
     "published": "Sun, 20 Dec 2026 21:48:09 +0600",
     "source": "https://evilgodfahim.github.io/sp/feeds/spectator_en.xml"
+  },
+  {
+    "id": "tag:theatlantic.com,2026:50-689871",
+    "title": "America’s Debt Game Can Go On Only So Long",
+    "link": "https://www.theatlantic.com/ideas/2026/12/us-national-debt-deficit/689871/",
+    "description": "At some point, the Jenga tower is bound to topple.",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://feeds.feedburner.com/TheAtlantic",
+    "thumbnail": "https://cdn.theatlantic.com/thumbor/FlKgYhJ4F5irygJJVU8ifzOCpBQ=/media/img/mt/2026/12/2026_12_18_Jenga_Debt_compressed/original.gif",
+    "thumbnail_type": "image/gif"
+  },
+  {
+    "id": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+    "title": "US intelligence points to Russia in deadly Serbian blast",
+    "link": "https://archive.is/o/ggFl1/https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+    "description": "Belgrade is reluctant to blame its traditional ally Moscow for explosion that killed 16 people ahead of presidential election",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://evilgodfahim.github.io/ftint/combined.xml"
+  },
+  {
+    "id": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+    "title": "Trump claims US report on election fraud and foreign interference submitted",
+    "link": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+    "description": "<p>Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details</p><p><a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner.</p><p>“It is ‌both comprehensive and highly accurate and, it is also, at ‌this moment, temporarily classified, ​but will be declassified at the appropriate ⁠time,” the president ​added in ​a ​Truth Social post, ​without ‌giving further ​details.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference\">Continue reading...</a>",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/7d6653e7f62633b4b580f73a9916cd4de5d79a0c/369_0_6139_4912/master/6139.jpg?width=700&quality=85&auto=format&fit=max&s=e54fbec9c9d0b95e9aacdef61780a61d",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+    "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+    "description": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-ukraine-attack-01-qljz/20int-ukraine-attack-01-qljz-mediumSquareAt3X.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/",
+    "title": "French police arrest hundreds as mass protests disrupt Christmas season",
+    "link": "https://archive.is/o/A5nuz/https://www.washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/",
+    "description": "More than 70,000 people took to the streets to demonstrate against rising costs, and tear gas was used in some areas. Retailers reported a sharp drop in Christmas shopping.",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://evilgodfahim.github.io/wpint/combined.xml"
+  },
+  {
+    "id": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
+    "title": "Hezbollah supporters hold mass protest in Beirut",
+    "link": "https://archive.is/o/A5nuz/https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
+    "description": "The protest was the largest demonstration so far against the decision to refer a Hezbollah explosives-smuggling case to a judicial body with expansive powers.",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://evilgodfahim.github.io/wpint/combined.xml"
+  },
+  {
+    "id": "https://www.washingtonpost.com/politics/2026/12/20/rubio-brands-cuba-failed-state-says-us-will-accelerate-change/",
+    "title": "Rubio brands Cuba a failed state, says U.S. will accelerate change",
+    "link": "https://archive.is/o/A5nuz/https://www.washingtonpost.com/politics/2026/12/20/rubio-brands-cuba-failed-state-says-us-will-accelerate-change/",
+    "description": "The secretary of state said the process will take time after the president said Friday that “something very dramatic and positive” could happen in Cuba in the next two years.",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://evilgodfahim.github.io/wpint/combined.xml"
+  },
+  {
+    "id": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
+    "title": "Iran to shut government on Dec 22 over gas shortages",
+    "link": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
+    "description": "",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "tag:theatlantic.com,2026:50-689882",
+    "title": "A Deadly Attack in Serbia Fits a Pattern",
+    "link": "https://www.theatlantic.com/international/2026/12/serbia-attack-russian-sabotage/689882/",
+    "description": "Russia’s military spy agency has a history of plausibly deniable acts of sabotage.",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://feeds.feedburner.com/TheAtlantic",
+    "thumbnail": "https://cdn.theatlantic.com/thumbor/eiUCPwldmaxORraLauekqv7S5iY=/media/img/mt/2026/12/2026_12_20_serbia_26346355204900/original.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.washingtonpost.com/opinions/2026/12/20/nothing-good-comes-envy-here-are-ways-fight-it/",
+    "title": "How modern life triggers the most joyless deadly sin",
+    "link": "https://archive.is/o/lkW9s/https://www.washingtonpost.com/opinions/2026/12/20/nothing-good-comes-envy-here-are-ways-fight-it/",
+    "description": "Of the seven deadly sins, envy is the odd man out.",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://evilgodfahim.github.io/wpo/combined.xml"
+  },
+  {
+    "id": "https://www.wsj.com/opinion/a-train-system-off-the-rails-e498e9ba",
+    "title": "A Train System Off the Rails",
+    "link": "https://archive.is/o/vL57B/https://www.wsj.com/opinion/a-train-system-off-the-rails-e498e9ba",
+    "description": "Adopting seemingly common-sense solutions for New York’s subway system isn’t easy.",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://evilgodfahim.github.io/wsjop/combined.xml",
+    "thumbnail": "https://opinion-images.wsj.net/im-13545412",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.bloomberg.com/opinion/features/2026-12-20/america-s-foreign-policy-is-back-up-for-grabs",
+    "title": "America’s Foreign Policy Is Back Up for Grabs - Bloomberg",
+    "link": "https://www.bloomberg.com/opinion/features/2026-12-20/america-s-foreign-policy-is-back-up-for-grabs",
+    "description": "America’s Foreign Policy Is Back Up for Grabs  Bloomberg",
+    "published": "Mon, 21 Dec 2026 01:40:04 +0600",
+    "source": "https://evilgodfahim.github.io/fpolicy/feed/geopolitics.xml"
   }
 ]
