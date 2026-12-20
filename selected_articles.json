@@ -339200,5 +339200,41 @@
     "description": "Who Is Senator John Kennedy? The Republican Winning Washington’s Spotlight  Modern Diplomacy",
     "published": "Sun, 20 Dec 2026 05:54:14 +0600",
     "source": "https://evilgodfahim.github.io/fpolicy/feed/geopolitics.xml"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+    "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+    "description": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
+    "published": "Sun, 20 Dec 2026 10:32:28 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/19/multimedia/19xp-stops-lkmv/19xp-stops-lkmv-mediumSquareAt3X.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews",
+    "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+    "link": "https://archive.is/o/soww3/https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews",
+    "description": "U.S. peace envoys floated to the Kremlin a plan to rethink the continent’s security. Allies asked: Is America still on our side?",
+    "published": "Sun, 20 Dec 2026 10:32:28 +0600",
+    "source": "https://evilgodfahim.github.io/wsjint/combined.xml",
+    "thumbnail": "https://images.wsj.net/im-72069876",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://spectator.com/article/the-unintended-consequences-of-anti-racism-training/",
+    "title": "The unintended consequences of ‘anti-racism’ training",
+    "link": "https://spectator.com/article/the-unintended-consequences-of-anti-racism-training/",
+    "description": "By Rosie Lewis",
+    "published": "Sun, 20 Dec 2026 10:32:28 +0600",
+    "source": "https://evilgodfahim.github.io/sp/feeds/spectator_en.xml"
+  },
+  {
+    "id": "https://lens.civicus.org/afghanistan-deeper-gender-apartheid-softer-diplomacy/",
+    "title": "Afghanistan: deeper gender apartheid, softer diplomacy - civicus lens",
+    "link": "https://lens.civicus.org/afghanistan-deeper-gender-apartheid-softer-diplomacy/",
+    "description": "Afghanistan: deeper gender apartheid, softer diplomacy  civicus lens",
+    "published": "Sun, 20 Dec 2026 10:32:28 +0600",
+    "source": "https://evilgodfahim.github.io/fpolicy/feed/geopolitics.xml"
   }
 ]
