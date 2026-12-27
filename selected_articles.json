@@ -345556,5 +345556,51 @@
     "description": "The promise of a more humane policy seems to be falling short.",
     "published": "Mon, 28 Dec 2026 01:54:42 +0600",
     "source": "https://evilgodfahim.github.io/wpo/combined.xml"
+  },
+  {
+    "id": "tag:theatlantic.com,2026:50-689981",
+    "title": "The Questions Trump Needs to Ask Before Invading Cuba",
+    "link": "https://www.theatlantic.com/ideas/2026/12/trump-cuba/689981/",
+    "description": "America appears on the brink of another reckless intervention.",
+    "published": "Mon, 28 Dec 2026 05:39:16 +0600",
+    "source": "https://feeds.feedburner.com/TheAtlantic",
+    "thumbnail": "https://cdn.theatlantic.com/thumbor/1-5X9DoPckgRCGNxpQlu_c0C9eI=/media/img/mt/2026/12/2026_12_27_Has_Anyone_Thought_Through_an_Attack_on_Cuba_Tom_Nichols/original.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+    "title": "US builds up military presence near Cuba as speculation of strike mounts",
+    "link": "https://archive.is/o/ggFl1/https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+    "description": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+    "published": "Mon, 28 Dec 2026 05:39:16 +0600",
+    "source": "https://evilgodfahim.github.io/ftint/combined.xml"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+    "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+    "description": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
+    "published": "Mon, 28 Dec 2026 05:39:16 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-sudan-ethiopia-0-kqfp/27int-sudan-ethiopia-0-kqfp-mediumSquareAt3X.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://moderndiplomacy.eu/2026/12/27/deadly-munitions-factory-blast-casts-shadow-over-serbias-presidential-election/",
+    "title": "Deadly Munitions Factory Blast Casts Shadow Over Serbia’s Presidential Election - Modern Diplomacy",
+    "link": "https://moderndiplomacy.eu/2026/12/27/deadly-munitions-factory-blast-casts-shadow-over-serbias-presidential-election/",
+    "description": "Deadly Munitions Factory Blast Casts Shadow Over Serbia’s Presidential Election  Modern Diplomacy",
+    "published": "Mon, 28 Dec 2026 05:39:16 +0600",
+    "source": "https://evilgodfahim.github.io/fpolicy/feed/geopolitics.xml"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+    "title": "A Quest to Undo Extinction",
+    "link": "https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+    "description": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+    "published": "Mon, 28 Dec 2026 05:39:16 +0600",
+    "source": "https://evilgodfahim.github.io/nytint/combined.xml",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
+    "thumbnail_type": "image/jpeg"
   }
 ]

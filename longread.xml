@@ -4,16 +4,7 @@
     <title>Longread</title>
     <link>https://yourusername.github.io/yourrepo/</link>
     <description>Quality in-depth reading: features, analysis, investigations</description>
-    <lastBuildDate>Sun, 27 Dec 2026 19:54:55 +0000</lastBuildDate>
-    <item>
-      <title>A Galactic Interior</title>
-      <link>https://www.theatlantic.com/photography/2026/12/day-16-2026-space-telescope-advent-calendar-galactic-interior/689739/</link>
-      <guid isPermaLink="false">tag:theatlantic.com,2026:50-689739</guid>
-      <description>Day 16 of the 2026 Space Telescope Advent Calendar</description>
-      <pubDate>Thu, 17 Dec 2026 00:52:55 +0600</pubDate>
-      <media:thumbnail url="https://cdn.theatlantic.com/thumbor/mCllZkVeV_-EXW05fr_vruGkp-o=/0x175:3000x1862/media/img/mt/2026/12/a16_2309a/original.jpg" />
-      <enclosure url="https://cdn.theatlantic.com/thumbor/mCllZkVeV_-EXW05fr_vruGkp-o=/0x175:3000x1862/media/img/mt/2026/12/a16_2309a/original.jpg" type="image/jpeg" length="0" />
-    </item>
+    <lastBuildDate>Sun, 27 Dec 2026 23:39:27 +0000</lastBuildDate>
     <item>
       <title>The Literary Industry Is Destroying Its Own Credibility</title>
       <link>https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/</link>
@@ -4382,6 +4373,15 @@ Host Megan McArdle is joined by Bishop Robert Barron, founder of Word on Fire, t
       <guid isPermaLink="true">https://www.washingtonpost.com/opinions/2026/12/27/unfinished-business-deinstitutionalization/</guid>
       <description>The promise of a more humane policy seems to be falling short.</description>
       <pubDate>Mon, 28 Dec 2026 01:54:42 +0600</pubDate>
+    </item>
+    <item>
+      <title>A Quest to Undo Extinction</title>
+      <link>https://archive.is/o/N6yE6/https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html</guid>
+      <description>A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.</description>
+      <pubDate>Mon, 28 Dec 2026 05:39:16 +0600</pubDate>
+      <media:thumbnail url="https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
