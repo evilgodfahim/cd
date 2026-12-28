@@ -4,16 +4,7 @@
     <title>Longread</title>
     <link>https://yourusername.github.io/yourrepo/</link>
     <description>Quality in-depth reading: features, analysis, investigations</description>
-    <lastBuildDate>Sun, 27 Dec 2026 23:39:27 +0000</lastBuildDate>
-    <item>
-      <title>The Literary Industry Is Destroying Its Own Credibility</title>
-      <link>https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/</link>
-      <guid isPermaLink="false">tag:theatlantic.com,2026:50-689790</guid>
-      <description>People who claim that AI detectors don’t work are the best friends a chatbot author could ask for.</description>
-      <pubDate>Thu, 17 Dec 2026 00:52:55 +0600</pubDate>
-      <media:thumbnail url="https://cdn.theatlantic.com/thumbor/INM_7_iGUHKMUkvIE4YAIIJRRCo=/media/img/mt/2026/12/2026_12_15_pangram/original.jpg" />
-      <enclosure url="https://cdn.theatlantic.com/thumbor/INM_7_iGUHKMUkvIE4YAIIJRRCo=/media/img/mt/2026/12/2026_12_15_pangram/original.jpg" type="image/jpeg" length="0" />
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 03:21:23 +0000</lastBuildDate>
     <item>
       <title>An Echo of Atrocities Past</title>
       <link>https://www.theatlantic.com/national-security/2026/12/latin-america-argentina-colombia-trials/689782/</link>
@@ -4382,6 +4373,15 @@ Host Megan McArdle is joined by Bishop Robert Barron, founder of Word on Fire, t
       <pubDate>Mon, 28 Dec 2026 05:39:16 +0600</pubDate>
       <media:thumbnail url="https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg" />
       <enclosure url="https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’</title>
+      <link>https://archive.is/o/soww3/https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews</link>
+      <guid isPermaLink="true">https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews</guid>
+      <description>Ukraine’s foot soldiers hide from Russian drones for months at a time, listening for enemy movements and fighting to stay alive.</description>
+      <pubDate>Mon, 28 Dec 2026 09:21:10 +0600</pubDate>
+      <media:thumbnail url="https://images.wsj.net/im-67614574" />
+      <enclosure url="https://images.wsj.net/im-67614574" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

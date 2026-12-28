@@ -345602,5 +345602,59 @@
     "source": "https://evilgodfahim.github.io/nytint/combined.xml",
     "thumbnail": "https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+    "title": "Trump says China export controls bill will become law without his signature",
+    "link": "https://archive.is/o/ggFl1/https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+    "description": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+    "published": "Mon, 28 Dec 2026 09:21:10 +0600",
+    "source": "https://evilgodfahim.github.io/ftint/combined.xml"
+  },
+  {
+    "id": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+    "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+    "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+    "description": "<p>Exit polls give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠opposition</p><p>Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists.</p><p>The student movement said preliminary results on Sunday showed Saičić won 86.6% of the vote, avoiding the need for a run-off.</p> <a href=\"https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest\">Continue reading...</a>",
+    "published": "Mon, 28 Dec 2026 09:21:10 +0600",
+    "source": "https://evilgodfahim.github.io/gd/merged.xml",
+    "thumbnail": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=700&quality=85&auto=format&fit=max&s=ac5a333b885e3842541de58f702ee295",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
+    "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+    "link": "https://archive.is/o/soww3/https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
+    "description": "Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law",
+    "published": "Mon, 28 Dec 2026 09:21:10 +0600",
+    "source": "https://evilgodfahim.github.io/wsjint/combined.xml",
+    "thumbnail": "https://images.wsj.net/im-98808188",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://spectator.com/article/why-russia-wouldnt-extend-the-christmas-ceasefire/?edition=us",
+    "title": "Why Russia wouldn’t extend the Christmas ceasefire",
+    "link": "https://spectator.com/article/why-russia-wouldnt-extend-the-christmas-ceasefire/?edition=us",
+    "description": "By Mark Galeotti",
+    "published": "Mon, 28 Dec 2026 09:21:10 +0600",
+    "source": "https://evilgodfahim.github.io/sp/feeds/spectator_us.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/recalling-the-bangladesh-student-protest-how-2024-quota-agitation-toppled-sheikh-hasina-govt-and-what-followed-101798422838889.html",
+    "title": "Recalling the Bangladesh student protest: How 2024 quota agitation toppled Sheikh Hasina’s govt and what followed",
+    "link": "https://www.hindustantimes.com/world-news/recalling-the-bangladesh-student-protest-how-2024-quota-agitation-toppled-sheikh-hasina-govt-and-what-followed-101798422838889.html",
+    "description": "",
+    "published": "Mon, 28 Dec 2026 09:21:10 +0600",
+    "source": "https://evilgodfahim.github.io/intop/filtered.xml"
+  },
+  {
+    "id": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews",
+    "title": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’",
+    "link": "https://archive.is/o/soww3/https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews",
+    "description": "Ukraine’s foot soldiers hide from Russian drones for months at a time, listening for enemy movements and fighting to stay alive.",
+    "published": "Mon, 28 Dec 2026 09:21:10 +0600",
+    "source": "https://evilgodfahim.github.io/wsjint/combined.xml",
+    "thumbnail": "https://images.wsj.net/im-67614574",
+    "thumbnail_type": "image/jpeg"
   }
 ]
