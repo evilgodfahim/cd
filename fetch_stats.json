@@ -7,8 +7,8 @@
     },
     "https://feeds2.feedburner.com/businessinsider": {
       "fetched": 50,
-      "passed_age": 45,
-      "capped": 45
+      "passed_age": 50,
+      "capped": 50
     },
     "https://feeds.feedburner.com/TheAtlantic": {
       "fetched": 25,
@@ -22,13 +22,13 @@
     },
     "https://evilgodfahim.github.io/ftint/combined.xml": {
       "fetched": 500,
-      "passed_age": 48,
-      "capped": 48
+      "passed_age": 47,
+      "capped": 47
     },
     "https://evilgodfahim.github.io/gd/merged.xml": {
       "fetched": 1000,
-      "passed_age": 71,
-      "capped": 71
+      "passed_age": 55,
+      "capped": 55
     },
     "https://evilgodfahim.github.io/nytint/combined.xml": {
       "fetched": 500,
@@ -42,8 +42,8 @@
     },
     "https://evilgodfahim.github.io/wsjint/combined.xml": {
       "fetched": 500,
-      "passed_age": 15,
-      "capped": 15
+      "passed_age": 14,
+      "capped": 14
     },
     "https://theweek.com/rss.xml": {
       "fetched": 50,
@@ -52,23 +52,23 @@
     },
     "https://www.wired.com/feed/rss": {
       "fetched": 50,
-      "passed_age": 7,
-      "capped": 7
+      "passed_age": 11,
+      "capped": 11
     },
     "https://www.newstatesman.com/feed": {
       "fetched": 20,
-      "passed_age": 3,
-      "capped": 3
+      "passed_age": 2,
+      "capped": 2
     },
     "https://www.thenation.com/rss/articles": {
       "fetched": 50,
-      "passed_age": 4,
-      "capped": 4
+      "passed_age": 5,
+      "capped": 5
     },
     "https://evilgodfahim.github.io/sp/feeds/spectator_en.xml": {
       "fetched": 500,
-      "passed_age": 15,
-      "capped": 15
+      "passed_age": 23,
+      "capped": 23
     },
     "https://evilgodfahim.github.io/sp/feeds/spectator_us.xml": {
       "fetched": 500,
@@ -77,13 +77,13 @@
     },
     "https://evilgodfahim.github.io/fto/combined.xml": {
       "fetched": 25,
-      "passed_age": 8,
-      "capped": 8
+      "passed_age": 12,
+      "capped": 12
     },
     "https://evilgodfahim.github.io/nytop/combined.xml": {
       "fetched": 70,
-      "passed_age": 13,
-      "capped": 13
+      "passed_age": 14,
+      "capped": 14
     },
     "https://evilgodfahim.github.io/wpo/combined.xml": {
       "fetched": 26,
@@ -107,13 +107,13 @@
     },
     "https://evilgodfahim.github.io/intop/filtered.xml": {
       "fetched": 500,
-      "passed_age": 40,
-      "capped": 40
+      "passed_age": 37,
+      "capped": 37
     },
     "https://evilgodfahim.github.io/fpolicy/feed/geopolitics.xml": {
       "fetched": 500,
-      "passed_age": 44,
-      "capped": 44
+      "passed_age": 42,
+      "capped": 42
     },
     "http://feeds.harvardbusiness.org/harvardbusiness": {
       "fetched": 100,
@@ -157,13 +157,13 @@
     },
     "https://www.inc.com/rss": {
       "fetched": 40,
-      "passed_age": 23,
-      "capped": 23
+      "passed_age": 24,
+      "capped": 24
     },
     "https://www.entrepreneur.com/latest.rss": {
       "fetched": 10,
-      "passed_age": 5,
-      "capped": 5
+      "passed_age": 6,
+      "capped": 6
     },
     "https://www.econlib.org/feed/": {
       "fetched": 10,
@@ -192,8 +192,8 @@
     },
     "https://evilgodfahim.github.io/eco/combined.xml": {
       "fetched": 500,
-      "passed_age": 36,
-      "capped": 36
+      "passed_age": 34,
+      "capped": 34
     }
   },
   "per_method": {
@@ -201,11 +201,11 @@
     "DIRECT": 8326
   },
   "total_fetched": 8326,
-  "total_passed_age": 574,
-  "total_new": 79,
-  "total_signal": 13,
-  "total_longread": 6,
-  "timestamp": "2026-12-31T03:07:32.251737",
-  "total_signal_deduped": 13,
-  "total_longread_deduped": 6
+  "total_passed_age": 573,
+  "total_new": 130,
+  "total_signal": 14,
+  "total_longread": 13,
+  "timestamp": "2026-12-31T10:45:01.597544",
+  "total_signal_deduped": 14,
+  "total_longread_deduped": 13
 }
